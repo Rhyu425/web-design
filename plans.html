@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>麓山手记 · 学习计划</title>
+  <meta name="description" content="中南大学软件工程新生的学习计划与进度">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+
+  <header class="site-header">
+    <a class="site-logo" href="./index.html">
+      <span class="logo-mark">麓</span>
+      <div class="logo-text">
+        <span class="logo-title">麓山手记</span>
+        <span class="logo-sub">NOTES FROM YUELU</span>
+      </div>
+    </a>
+
+    <nav class="main-nav">
+      <a href="./index.html">个人主页</a>
+      <a href="./campus.html">校园信息</a>
+      <a href="./plans.html" aria-current="page">学习计划</a>
+    </nav>
+
+    <span class="site-sub">中南大学 · 2026 秋</span>
+  </header>
+
+  <main id="main">
+
+    <!-- 页面标题区 -->
+    <section class="page-hero">
+      <span class="eyebrow">AUTUMN TO WINTER · A SMALL PLAN</span>
+      <h1>把秋冬，分成几个能完成的小段</h1>
+      <p class="hero-desc">不想把日子排太满，只想把几件小事做完整。</p>
+    </section>
+
+    <!-- 学期刻度 -->
+    <section class="semester-scale">
+      <h2>走到哪儿了</h2>
+      <div class="scale-item">
+        <span class="scale-name">实验一的页面</span>
+        <div class="scale-bar">
+          <span class="scale-fill scale-60"></span>
+        </div>
+      </div>
+      <div class="scale-item">
+        <span class="scale-name">样式与布局</span>
+        <div class="scale-bar">
+          <span class="scale-fill scale-40"></span>
+        </div>
+      </div>
+      <div class="scale-item">
+        <span class="scale-name">课外阅读</span>
+        <div class="scale-bar">
+          <span class="scale-fill scale-30"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 三件想做完的事 -->
+    <section class="task-section">
+      <h2>三件想做完的事</h2>
+      <p class="section-note">一份静态示例，复选框和删除按钮不可点击。</p>
+      <ul class="task-list">
+        <li>
+          <span class="task-index">01</span>
+          <input type="checkbox" id="task-1" disabled>
+          <label for="task-1">把三页 HTML 的结构和内容写完</label>
+          <span class="task-status">待完成</span>
+          <button type="button" class="btn-delete" aria-label="删除计划：把三页 HTML 的结构和内容写完" disabled>×</button>
+        </li>
+        <li>
+          <span class="task-index">02</span>
+          <input type="checkbox" id="task-2" disabled>
+          <label for="task-2">给三页加上统一样式和响应式</label>
+          <span class="task-status">待完成</span>
+          <button type="button" class="btn-delete" aria-label="删除计划：给三页加上统一样式和响应式" disabled>×</button>
+        </li>
+        <li class="done">
+          <span class="task-index">03</span>
+          <input type="checkbox" id="task-3" disabled checked>
+          <label for="task-3">整理项目目录，收集秋冬照片</label>
+          <span class="task-status">已完成</span>
+          <button type="button" class="btn-delete" aria-label="删除计划：整理项目目录" disabled>×</button>
+        </li>
+      </ul>
+    </section>
+
+    <!-- 一周的安排 -->
+    <section class="schedule-section">
+      <h2>一周的安排</h2>
+      <table class="schedule-table">
+        <thead>
+          <tr>
+            <th scope="col">时段</th>
+            <th scope="col">安排</th>
+            <th scope="col">时长</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>周一晚上</td>
+            <td>给首页和活动页补完样式，修响应式断点</td>
+            <td>约 2 小时</td>
+          </tr>
+          <tr>
+            <td>周三下午</td>
+            <td>整理活动卡片素材，检查图片路径和尺寸</td>
+            <td>约 1.5 小时</td>
+          </tr>
+          <tr>
+            <td>周末</td>
+            <td>读半本书，写实验报告草稿</td>
+            <td>约 3 小时</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- 添加表单 -->
+    <section class="add-section">
+      <h2>往计划里添一条</h2>
+      <p class="form-desc">把突然想到的一件小事记下来，让它不被忘记。</p>
+      <form class="add-form">
+        <fieldset disabled>
+          <label for="new-task">计划内容</label>
+          <input type="text" id="new-task" name="task-content" placeholder="比如：拍一张图书馆窗边的夕阳">
+          <button type="submit" class="btn-submit">添上</button>
+        </fieldset>
+      </form>
+      <p class="form-note">本实验为结构预览，表单暂不接受输入，点击提交不会生效。</p>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-brand">
+      <span class="footer-name">麓山手记</span>
+      <span class="footer-slogan">认真学习，也认真生活。</span>
+    </div>
+
+    <div class="footer-motto">
+      <q>知行合一，经世致用</q>
+    </div>
+
+    <div class="footer-meta">
+      <span>&copy; 2026 麓山手记</span>
+      <span>Web程序设计 · 实验一</span>
+    </div>
+  </footer>
+</body>
+</html>
